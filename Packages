@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.3.0
+Version: 0.4.0
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 449
-Description: 全局虚拟摄像头越狱插件：将微信/QQ/Telegram 等视频通话 App 的摄像头画面替换为本地视频，支持本机预览同步、多视频库、浏览器的 127.0.0.1:8092 控制面板、旋转/镜像/帧率设置，以及实时取屏幕平均色给视频染色。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.3.0_iphoneos-arm64_Rootless.deb
-Size: 105704
-MD5sum: 20446053bd86060c7ac3bb6a2b142906
-SHA1: 9c77f5b3ae43b81a33ff5de4331f202cb2f21742
-SHA256: bc7ad38c6396bff65a15bbf3a3fafd3fc953d796a8dae1be633869bf4dde36d6
-SHA512: 17c968e5fd18b0352356e9aaf45a15a5c42cc0613bd318e18ef72b96168b6f0159f376f4526ff74e296a7cb75a7521cb1ce098784a6441caa89cbc8fea512bff
+Installed-Size: 491
+Description: 全局虚拟摄像头越狱插件：将微信/QQ/Telegram 等视频通话 App 的摄像头画面替换为本地视频，支持本机预览同步、多视频库、浏览器的 127.0.0.1:8092 控制面板、旋转/镜像/帧率设置、实时取屏幕平均色给视频染色，以及可拖动的 9 宫格悬浮分段播放。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.4.0_iphoneos-arm64_Rootless.deb
+Size: 132334
+MD5sum: 728ae75331e8bb04482f89053b27db94
+SHA1: 776cc581adf4e986bf212bb0f664f5de686857be
+SHA256: 0ac5f54c5f44143b2f8c5495cf6ce24beeb4607049601ed873208f792ba10756
+SHA512: 73f3855172ffc35fb404734d4d4698d6daeacb3d46aa1892f78c85d93bd948eed961c43a0f2cfbf2bfbc71efccd3b2bcb4ce57a203dbd0552ecd8f9836786e4d
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.3.0
+Version: 0.4.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 449
-Description: 全局虚拟摄像头越狱插件：将微信/QQ/Telegram 等视频通话 App 的摄像头画面替换为本地视频，支持本机预览同步、多视频库、浏览器的 127.0.0.1:8092 控制面板、旋转/镜像/帧率设置，以及实时取屏幕平均色给视频染色。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.3.0_iphoneos-arm64e_RootHide.deb
-Size: 105962
-MD5sum: 4ea8a8406db6a3dee534db83c0548fb8
-SHA1: 47900c328d4b27d437ada9dc7405d17ecbc2cf43
-SHA256: c3ef812d9f1c7b434a7c11fc6fd0122de33581e439e22da8985ea8a375e843fc
-SHA512: bc4512720d53a400eeea62d7863136280b6a18da06bfb01a09564f01b70ee083e18ad84c52658da9f08078e1d4a641b4c96dadc5c64b52c2ed9301fd78b71ed4
+Installed-Size: 491
+Description: 全局虚拟摄像头越狱插件：将微信/QQ/Telegram 等视频通话 App 的摄像头画面替换为本地视频，支持本机预览同步、多视频库、浏览器的 127.0.0.1:8092 控制面板、旋转/镜像/帧率设置、实时取屏幕平均色给视频染色，以及可拖动的 9 宫格悬浮分段播放。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.4.0_iphoneos-arm64e_RootHide.deb
+Size: 132536
+MD5sum: b2472de67f4e11159dc8373faa10b6e9
+SHA1: 50c994ceb34254d25045694302d90ee1dd0aae9d
+SHA256: ba0a160469e91f2e914ac35c25ed90b3c820e4916a34e235afafcc1489c4e6f3
+SHA512: af4933615848a8345fda7a66cfd139a3934e577bf9134970265ce8af99728b4c4d4b7f6b16af7ee264d70643d1b2ad74379c3833430f562ef39e8ea248780e6b
 Icon: icons/virtualcamera.png
