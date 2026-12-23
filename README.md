@@ -4,8 +4,8 @@
 
 ## 下载
 
-- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.13_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.13_iphoneos-arm64_Rootless.deb)
-- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.13_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.13_iphoneos-arm64e_RootHide.deb)
+- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.14_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.14_iphoneos-arm64_Rootless.deb)
+- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.14_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.14_iphoneos-arm64e_RootHide.deb)
 
 ## 功能
 
