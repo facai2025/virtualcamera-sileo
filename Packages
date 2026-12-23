@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.7.5
+Version: 0.7.6
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
 Installed-Size: 1250
-Description: 系统服务层视频替换测试版（0.7.5）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.5_iphoneos-arm64_Rootless.deb
-Size: 252140
-MD5sum: ce5d93bc4b3d0d26afa59f869a110f62
-SHA1: afcf414c90d8aafa44e9d2b9ff924ec4cdad2524
-SHA256: 391449a2ffe0c63d1610b0e1de8bddd22236328c36970ba2bcbe5b790dbeea81
-SHA512: 602f614903aed455aad693e87f1309442759c1a3fb3064734fdb50f5154211b5acb7f11041d5ba54676ab72b0aee231beef7f0b9446083a454e75c52d594764a
+Description: 系统服务层视频替换测试版（0.7.6）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.7.6_iphoneos-arm64_Rootless.deb
+Size: 252360
+MD5sum: 80c24fc179e7d9ceb79b644c46711d65
+SHA1: 4741372ac4324682bfd505fb6ae6fe5e88572e7e
+SHA256: 1ac7e5b0675e34e1fd635aee886173ebbcf04931f5a954613cfd67cb1868c572
+SHA512: 8576a4f9aec5fb55d694bedbadf02596539d3cf0823121c5c4fe9dbe2681effc7f608f465ecad41b5725b2fedcc899984421709b4403ddf273feff4c6906ac17
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.7.5
+Version: 0.7.6
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
 Installed-Size: 1250
-Description: 系统服务层视频替换测试版（0.7.5）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.5_iphoneos-arm64e_RootHide.deb
-Size: 252400
-MD5sum: cd60d5eedf8622460f78f59b8a029685
-SHA1: 024b2337a9d57c0295efb6ed422ed1bf89b7c371
-SHA256: 5d9f3e273338efdeb9fa5b4afbd4ad7fb6b3983e6adab1a4a764072e2cd4743f
-SHA512: 6215cb6cc69a8cc7837c9e166b6cdba2f25597fc95dfb27feab5e699014cdd6cc8b7fd084823b0b255543874ce522a10801b5519e5df0a446c8aa893df9c9503
+Description: 系统服务层视频替换测试版（0.7.6）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.7.6_iphoneos-arm64e_RootHide.deb
+Size: 252624
+MD5sum: 64ee29b3495bf31bec3d8c9f5d2c4ac5
+SHA1: ed76ac37a177dbf7afda2e3920465fde59c80f85
+SHA256: 188e9dfcccd9a22f679a594cb5c3baa27db6fcdcd3caa0e5c309fc3aa5c14426
+SHA512: a604f566e7f2cf6c872fad01f95138cf2436010fcaed5e3886c8e5fd8781b2ef1ae3b5bc0c5cdfab0c9146c4718ae839e6447bfb72262447c93418b4cbf68fd6
 Icon: icons/virtualcamera.png
