@@ -19,7 +19,7 @@ ul{padding-left:20px;color:#c3cee0;line-height:1.8;font-size:13px}
 </style></head><body><div class="wrap">
 <img src="CydiaIcon.png" alt="VirtualCamera">
 <h1>VirtualCamera Sileo 源</h1>
-<p class="sub">把视频通话里的摄像头画面换成你选好的视频 · 视频缩放/声音 · 屏幕平均色实时染色 · 9宫格控制面板 · Rootless / RootHide</p>
+<p class="sub">只注入系统相机 App · 预览替换 · 录像替换（含视频原声） · 视频缩放/染色 · 9宫格控制面板 · Rootless / RootHide</p>
 <div class="card">
 <h2>在 Sileo 中添加</h2>
 <p class="muted">把下面的地址填到 Sileo → 来源 → 右上角 + 即可。安装后可点主屏幕「虚拟摄像头」图标（会在 Safari 打开控制面板），或直接打开 Safari 访问 <code>http://127.0.0.1:8092</code> 管理视频。</p>
@@ -31,8 +31,8 @@ ul{padding-left:20px;color:#c3cee0;line-height:1.8;font-size:13px}
 <div class="card">
 <h2>当前包含</h2>
 <p class="muted">
-<strong>VirtualCamera (Rootless)</strong> 0.6.1 — Dopamine 无根环境<br>
-<strong>VirtualCamera (RootHide)</strong> 0.6.1 — RootHide 隐根环境<br>
+<strong>VirtualCamera (Rootless)</strong> 0.6.2 — Dopamine 无根环境<br>
+<strong>VirtualCamera (RootHide)</strong> 0.6.2 — RootHide 隐根环境<br>
 </p>
 </div>
 <div class="card">
@@ -40,13 +40,13 @@ ul{padding-left:20px;color:#c3cee0;line-height:1.8;font-size:13px}
 <ul>
 <li>安装与越狱类型对应的包，安装脚本会启动 <code>com.virtualcamera.daemon</code>。</li>
 <li>点主屏幕「虚拟摄像头」图标，会在 Safari 打开控制面板；也可以直接打开 Safari 访问 <code>http://127.0.0.1:8092</code>，导入视频并选中，打开虚拟摄像头开关。</li>
-<li>彻底关闭并重新打开微信 / QQ 等视频通话 App，再发起视频通话。</li>
+<li>安装后只对系统相机 App 生效；微信、QQ、Telegram、Nicegram 等其他 App 不会加载本插件。请彻底关闭并重新打开系统相机再测试。</li>
 <li>如需调整旋转或镜像，可在控制面板中修改。</li>
 <li>要让视频实时带上当前屏幕的色调，打开「屏幕颜色染色」并调节强度；强度 0% 为原视频，100% 为纯屏幕平均色。</li>
 <li>要拉近/拉远画面，打开「视频缩放」并调节倍率（0.5x–3.0x）。</li>
-<li>打开「视频声音」会用所选视频原声替换麦克风采集；开启时通话只使用视频声音，不使用麦克风，关闭后恢复麦克风。悬浮窗顶部也有声音按钮。</li>
+<li>打开「视频声音」后，系统相机预览会播放所选视频原声；开启声音时录制视频，停止后录像文件会替换为所选视频文件（含视频原声），不再使用麦克风。关闭声音后，录像保持系统相机原始录像（真实相机+麦克风）。悬浮窗顶部也有声音按钮。</li>
 <li>控制面板右下角有视频预览浮窗，显示当前毫秒，可拖动/收起，用来参考 9 个时间段。</li>
-<li>9宫格控制面板默认开启：按钮为 1 张、2 上、3 眨、4 左、5 正、6 右、8 下，7/9 保持数字；点哪个就播放哪个时间段，要回到整段视频请点控制面板的「播放整段视频」。顶部按钮可切换旋转、屏幕染色、缩放和声音。</li>
+<li>9宫格控制面板默认开启，只在系统相机 App 中显示：按钮为 1 张、2 上、3 眨、4 左、5 正、6 右、8 下，7/9 保持数字；点哪个就播放哪个时间段，要回到整段视频请点控制面板的「播放整段视频」。顶部按钮可切换旋转、屏幕染色、缩放和声音。</li>
 </ul>
 </div>
 <div class="card warn">
