@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.7.1
+Version: 0.7.2
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 1080
+Installed-Size: 1247
 Description: 系统服务层视频替换测试版（0.7.0）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.1_iphoneos-arm64_Rootless.deb
-Size: 242802
-MD5sum: 3937e9b49d949116c2e5bd641f96e749
-SHA1: dd34a5f5f347f4f4c2240ea2f1368757ffa05ac2
-SHA256: c9d3be81b7223e3e877cd7d4c9a181868773074f281b224eaf639214e805fa14
-SHA512: 6c515edc96bac989dd0e52edba4bfac44c6caf50dbae19c6a3f55882c95593bc5d664dabfd82cfd92a729c2c3498f07202cec767b21fdd224cfd4dcc503f1acf
+Filename: debs/VirtualCamera_0.7.2_iphoneos-arm64_Rootless.deb
+Size: 247942
+MD5sum: df9538b96753cb0017c8514ec85677ce
+SHA1: 8529f1fde58e4e023f1d36c33039c864836b90a8
+SHA256: 61f774cf2c54ab115c4a2a03ea259df9b9ddfbbee7dc193d70b56412d3d6f569
+SHA512: bb613239778347290c57cba8dc0ebbf39fc9afd537539ca42841f91996e84661ebfd218e3c2253722981554d9085a66fb751e9bb7951d9ecd79dc671b419c5ac
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.7.1
+Version: 0.7.2
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 1080
+Installed-Size: 1247
 Description: 系统服务层视频替换测试版（0.7.0）：不向 App 注入相机 dylib，由 SpringBoard 解码所选视频并通过共享 IOSurface 交给 mediaserverd 替换视频帧；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；音频暂未在系统层替换，当前构建仅用于验证系统服务层视频替换。其余功能包括多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.1_iphoneos-arm64e_RootHide.deb
-Size: 243076
-MD5sum: c43641acd2a3d9bcd67d02b943a5785b
-SHA1: f247a300e6f9cb0f5920be61feeb5a062b42d774
-SHA256: c94a5d121311103621d85225994270ea4e3493387a54c346641b625cec0e4432
-SHA512: 289734abf4dd268c08296ee36eb9207187366bf5d2104ab7be64265c50f66c4f26699fd207bcf029a065f8eccab403177c41184a0bc2bac2551dbfe14da89f48
+Filename: debs/VirtualCamera_0.7.2_iphoneos-arm64e_RootHide.deb
+Size: 248204
+MD5sum: 3443506640b9794e512212edb088df96
+SHA1: 1d8f4a5dfaabd4102c2443ca3f1fa7bb34c7d2c2
+SHA256: 349edcd31072aa6056aa4edd5496e688586a61b24d74176e72831f486bba5f42
+SHA512: 7f1066c543f6fb2cf37bfca9567a1bb63ee57efb8c7d227d824124d68ff37ab820f4e5044e5a9798536e73f439b97a9bc05da66216039df3375ee03ca69673db
 Icon: icons/virtualcamera.png
