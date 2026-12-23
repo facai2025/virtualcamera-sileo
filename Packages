@@ -9,11 +9,11 @@ Author: VirtualCamera
 Installed-Size: 683
 Description: 只注入系统相机 App（com.apple.camera）的虚拟摄像头越狱插件：系统相机预览显示所选本地视频；开启声音时，录像完成后用所选视频文件（含视频原声）替换系统相机录像，关闭声音时保留系统相机原始录像（真实相机+麦克风）；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗，以及默认开启的 9 宫格控制面板（1 张/2 上/3 眨/4 左/5 正/6 右/8 下，点哪个播放哪个，带旋转/染色/缩放/声音按钮）。需要 iOS 15+，支持 Rootless 与 RootHide。
 Filename: debs/VirtualCamera_0.6.3_iphoneos-arm64_Rootless.deb
-Size: 205932
-MD5sum: afa26cca5406f308b8bb594ac371f2eb
-SHA1: 9cc4aebdbc68c18464b01f1dcc8188f6fcf89bf8
-SHA256: db24d06945132ba175a2197728f0497f4656bb31e7dae18c86b3f69c8e053be5
-SHA512: 9b7d477a0290f40e1da77035335cb10e8bb2b90cb5ed9527ad0e0cde95a36bcfcd2dcde1e9affa658592693baf11d03e72a09741734c7fb2081da46627e3914b
+Size: 205944
+MD5sum: fb688a36db70b3bdb646f1ce2ffc4fa8
+SHA1: c112ab7a61504d7c8e33654c74d99113310978de
+SHA256: ee590b7da655760d8980b4a9ca789eb544ae9969ae89e8b93ea5e0e5ebcbaf94
+SHA512: 6a4d4d8674ac019d7508a52241ebd7eeba1f37517998305abcf9eb6968f1e5b6c7b65cb35c40e3c5fdcbec771129aa4132e9e6e377edc94b465a4a997c3313a0
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
@@ -27,9 +27,9 @@ Author: VirtualCamera
 Installed-Size: 683
 Description: 只注入系统相机 App（com.apple.camera）的虚拟摄像头越狱插件：系统相机预览显示所选本地视频；开启声音时，录像完成后用所选视频文件（含视频原声）替换系统相机录像，关闭声音时保留系统相机原始录像（真实相机+麦克风）；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗，以及默认开启的 9 宫格控制面板（1 张/2 上/3 眨/4 左/5 正/6 右/8 下，点哪个播放哪个，带旋转/染色/缩放/声音按钮）。需要 iOS 15+，支持 Rootless 与 RootHide。
 Filename: debs/VirtualCamera_0.6.3_iphoneos-arm64e_RootHide.deb
-Size: 206188
-MD5sum: 128567d9bab6bfda340a0408ddeb67a9
-SHA1: 57ba8ef051095dc1b5b8046bea6dc5da74c01689
-SHA256: 4bc6ae9581cc2a14278a1e290d2d9ccb0c00856c75a9d785962352762db74063
-SHA512: c1dba05bbf13379c09d55eddbebd9324237bc2bad0bdbdb266f84b792d1545d5d4a0ed43c1706c165f6b6731fb2973bba0a1a0742e782bed98f63bdae22dee29
+Size: 206200
+MD5sum: 5df09c5f6c0e349480a57ac7e3a32a46
+SHA1: d9872b1b4ca4af44e193e191b4cf71e85d18c6ef
+SHA256: 13394d1757e2ab2c6e2b5a0640c02ca3d51aa91957557d488bc673cac421c44e
+SHA512: 516dd174a8d90b57b70be76a44abc396037ff842c5bc0558155cc096e2a6cbb10976929c5896a8d12284ec5bcac163301b94379c3d25d9338c36ae8386d086fa
 Icon: icons/virtualcamera.png
