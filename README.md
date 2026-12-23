@@ -4,8 +4,8 @@
 
 ## 下载
 
-- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.6.4_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.6.4_iphoneos-arm64_Rootless.deb)
-- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.6.4_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.6.4_iphoneos-arm64e_RootHide.deb)
+- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.6.5_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.6.5_iphoneos-arm64_Rootless.deb)
+- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.6.5_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.6.5_iphoneos-arm64e_RootHide.deb)
 
 ## 功能
 
@@ -43,13 +43,13 @@
 
 ## 9宫格控制面板说明
 
-默认开启，在桌面和所有 App 上浮出一个可拖动的小型 3×3 控制面板，像 MicVoice 悬浮球一样常驻。按钮标签为 1 张、2 上、3 眨、4 左、5 正、6 右、8 下，7/9 保持数字；点哪个就播放哪个毫秒区间，不再“再点一次回到整段视频”，要回整段请点控制面板的“播放整段视频”。`0–0` 视为无效段，选中时回退到整段视频。顶部按钮分别是旋转、屏幕染色开关、缩放开关、声音开关；下方“倍率”和“强度”行的 − / + 可调缩放倍率和染色强度。悬浮窗不再提供 × 关闭；要关闭请用控制面板里的“9宫格悬浮窗（全局）”开关。控制面板只显示数字，不再解码视频画面。
+默认开启，由 SpringBoard 层常驻显示一份，在桌面和所有 App 上都能看到，像 MicVoice 悬浮球一样常驻，不会因为切换 App 消失或重复出现两个。按钮标签为 1 张、2 上、3 眨、4 左、5 正、6 右、8 下，7/9 保持数字；点哪个就播放哪个毫秒区间，不再“再点一次回到整段视频”，要回整段请点控制面板的“播放整段视频”。`0–0` 视为无效段，选中时回退到整段视频。顶部按钮分别是旋转、屏幕染色开关、缩放开关、声音开关；下方“倍率”和“强度”行的 − / + 可调缩放倍率和染色强度。悬浮窗不再提供 × 关闭；要关闭请用控制面板里的“9宫格悬浮窗（全局）”开关。控制面板只显示数字，不再解码视频画面。
 
 ## 限制
 
 - 已测试：iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless。
 - RootHide 包为同代码 arm64e 构建，未在 RootHide 设备上实测。
-- 相机替换注入所有使用 UIKit 的 App；悬浮窗为独立全局组件，也会在桌面和所有 App 显示。升级后请重启 SpringBoard，并彻底关闭再打开对应 App。
+- 相机替换注入所有使用 UIKit 的 App；悬浮窗由 SpringBoard 层常驻显示一份，桌面和所有 App 可见，不会重复出现两个。升级后请重启 SpringBoard，并彻底关闭再打开对应 App。
 - 录像替换依赖 `AVCaptureMovieFileOutput` 录制代理；使用其他录制实现的 App 可能不会替换。
 - 预览替换依赖 `AVCaptureVideoPreviewLayer` + `AVCaptureVideoDataOutput`；照片、Live Photo 和特殊相机模式可能不会替换。
 - 当前没有把预览里的缩放/旋转/镜像/屏幕染色和 9 宫格循环烧录进录像文件；录像文件是所选视频原文件。

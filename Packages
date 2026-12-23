@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.6.4
+Version: 0.6.5
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 856
-Description: 全 App 虚拟摄像头越狱插件：所有 App 共用同一套虚拟相机设置，系统相机/悬浮窗更改后其他 App 一起跟随；系统相机预览显示所选本地视频，开启声音时录像完成后用所选视频文件（含视频原声）替换录像，关闭声音时保留原始录像（真实相机+麦克风）；9 宫格悬浮窗是独立全局组件，在桌面和所有 App 上常驻，支持旋转、染色开关与强度、缩放开关与倍率、声音开关；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.6.4_iphoneos-arm64_Rootless.deb
-Size: 222366
-MD5sum: 12e7a267b94300400a3119e791c9f849
-SHA1: 1a28edff2ba92c804e84aa7abc1e31273c5b940f
-SHA256: 0a7f876a1d51d82cda75080bc41d711f1288f674d6edcecac67886eb477473b7
-SHA512: 8ea64fb2d487c6c3934f882fdd50a48e78876d3033a5a6b1506c9f6d6c3683b45cbd7b67a686860507b9d625c687454eddc3d129545a8385cacfe15455c27f36
+Installed-Size: 857
+Description: 全 App 虚拟摄像头越狱插件：所有 App 共用同一套虚拟相机设置，系统相机/悬浮窗更改后其他 App 一起跟随；系统相机预览显示所选本地视频，开启声音时录像完成后用所选视频文件（含视频原声）替换录像，关闭声音时保留原始录像（真实相机+麦克风）；9 宫格悬浮窗由 SpringBoard 层常驻显示一份（桌面和所有 App 可见，不会重复出现两个），支持旋转、染色开关与强度、缩放开关与倍率、声音开关；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.6.5_iphoneos-arm64_Rootless.deb
+Size: 222472
+MD5sum: b065241950f7fb162ee9a93703ea1182
+SHA1: 31a2299497ba3d90f843f4db5feb7dadcefdfa35
+SHA256: 5586eb8b9ba3b2dc7dd22db0f50e152d9ca9987ee2950b48af3afa50e025f540
+SHA512: c315866085b6781ad92e6baa8ab04f2c462e1122551935498f158d3de73c937bd672ac3665bc29849346fb36a9cebddf566c11517749a8e4a2caac23c932fd81
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.6.4
+Version: 0.6.5
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 856
-Description: 全 App 虚拟摄像头越狱插件：所有 App 共用同一套虚拟相机设置，系统相机/悬浮窗更改后其他 App 一起跟随；系统相机预览显示所选本地视频，开启声音时录像完成后用所选视频文件（含视频原声）替换录像，关闭声音时保留原始录像（真实相机+麦克风）；9 宫格悬浮窗是独立全局组件，在桌面和所有 App 上常驻，支持旋转、染色开关与强度、缩放开关与倍率、声音开关；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.6.4_iphoneos-arm64e_RootHide.deb
-Size: 222624
-MD5sum: ca076d5d474e4cb944e239ef3876155c
-SHA1: 4d697764aef5c0e5a986a69f38dbae45d7054755
-SHA256: ed6ebbf1bab88fd8ed22c7263ebaa3a256be9fea1d124f6471a223eda4f2b5e2
-SHA512: 64ec71d5d8beacfae0769ba3ddebe5b04d3bf07832a0e3453e904ddff20cf77ac9b840b241716cf35f6f856013a00745acb6a29817d00d4b6b0c6b49fe98566b
+Installed-Size: 857
+Description: 全 App 虚拟摄像头越狱插件：所有 App 共用同一套虚拟相机设置，系统相机/悬浮窗更改后其他 App 一起跟随；系统相机预览显示所选本地视频，开启声音时录像完成后用所选视频文件（含视频原声）替换录像，关闭声音时保留原始录像（真实相机+麦克风）；9 宫格悬浮窗由 SpringBoard 层常驻显示一份（桌面和所有 App 可见，不会重复出现两个），支持旋转、染色开关与强度、缩放开关与倍率、声音开关；支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、屏幕平均色实时染色、控制面板毫秒预览浮窗。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.6.5_iphoneos-arm64e_RootHide.deb
+Size: 222726
+MD5sum: b37b882ac013e161f9caa6be6d5289b0
+SHA1: 0c0be6976dfba3e6b6024767c01bbd8d6834890b
+SHA256: 4a8bbfa1ac7bcffab86d438f0adad57e98c8ef5e75e3a61be4858580809c0c70
+SHA512: 1dacbbd1203f0da9131280a0eb3dd08fc358a24bc04ef09ff5eb8f9fe25bebb655b74779f62d21c1b5703f883a90cd03c7bb616b67d66b00a5ca27303235c339
 Icon: icons/virtualcamera.png
