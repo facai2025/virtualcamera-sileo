@@ -4,14 +4,14 @@
 
 ## 下载
 
-- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.48_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.48_iphoneos-arm64_Rootless.deb)
-- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.48_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.48_iphoneos-arm64e_RootHide.deb)
+- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.49_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.49_iphoneos-arm64_Rootless.deb)
+- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.49_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.49_iphoneos-arm64e_RootHide.deb)
 
 ## 功能
 
 - **所有 App 共用同一套虚拟相机设置**：系统相机/悬浮窗改什么，微信、QQ、Telegram、Nicegram 等 App 的虚拟相机一起跟着变。
 - 所有 App 的相机预览显示所选本地视频（mediaserverd 系统层替换）。
-- 系统相机音轨在系统层替换为所选视频声音；微信/QQ/陌陌聊天拍摄的录音通过 App 内仅音频输入钩子（AudioQueue/AudioUnit）替换为所选视频原声，不安装 App 侧视频帧/预览钩子。关闭声音时保持真实麦克风。
+- 系统相机音轨在系统层替换为所选视频声音；mediaserverd 还在 CoreAudio HAL 麦克风输入 IOProc 层替换系统麦克风 PCM，覆盖微信/QQ/陌陌聊天拍摄的 AudioQueue 录音；不向任何 App 注入 dylib。关闭声音时保持真实麦克风。
 - 多视频库、旋转、水平镜像、帧率（5–30 fps）设置。
 - 视频缩放 0.5x–3.0x，可拉近/拉远画面。
 - 视频声音：开启后在相机预览中播放所选视频原声；控制面板和悬浮窗均可开关。
@@ -39,7 +39,7 @@
 
 ## 视频声音说明
 
-打开“视频声音”后，相机预览会播放所选视频原声；系统相机音轨在 mediaserverd 层替换为所选视频声音；微信/QQ/陌陌聊天拍摄时，App 进程内的 AudioQueue/AudioUnit 录音输入会被替换为所选视频音轨，不再混入麦克风。关闭“视频声音”后，预览不播放视频原声，录音保持真实麦克风。控制面板的“视频声音”和悬浮窗“声音”按钮开关同一个设置。录像保持 App 原录制时长和流程；少数通过 AVCaptureMovieFileOutput 录制的 App 仍保留整文件回退（时长会变成所选视频时长）。所有 App 共用同一套设置。
+打开“视频声音”后，相机预览会播放所选视频原声；系统相机音轨在 mediaserverd 层替换为所选视频声音；微信/QQ/陌陌聊天拍摄时，mediaserverd 在 CoreAudio HAL 麦克风输入 IOProc 中替换 PCM，App 拿到的就是所选视频音轨，不再混入麦克风。系统麦克风替换只在相机采集最近 2 秒内有画面时生效，语音消息和纯语音通话保持真实麦克风。关闭“视频声音”后，预览不播放视频原声，录音保持真实麦克风。控制面板的“视频声音”和悬浮窗“声音”按钮开关同一个设置。录像保持 App 原录制时长和流程。所有 App 共用同一套设置。
 
 ## 9宫格控制面板说明
 
@@ -47,11 +47,10 @@
 
 ## 限制
 
-- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide；0.7.48 微信文件传输助手聊天拍摄 8 秒录制中，日志确认 `AudioQueueNewInput`（44.1kHz/单声道）输入被替换为所选视频音轨，录制完成且 App 未退出；0.7.44 微信聊天 60 秒录制通过。iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless 在 0.7.44 验证。
+- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide。0.7.48 曾用 App 内 AudioQueue 钩子验证微信文件传输助手聊天拍摄 8 秒录音替换且 App 未退出；0.7.44 微信聊天 60 秒录制通过。iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless：0.7.49 安装并测试 QQ 319046920 聊天拍摄，manager 日志确认 `audio HAL hooks installed: create=1 createBlock=1 getProperty=1`、`audio HAL input: dev=222 rate=48000 ch=1 bits=32 frames=1024`、`audio HAL input replaced`；全程无 App 注入，录制并发送成功。iPhone X 的微信在测试时为未登录状态，微信端到端未在该机复测。
 - 0.7.44 遗留问题：切换 9 宫格后相机 App 偶尔直接退回桌面，仍未单独重测。
-- 相机视频替换走 mediaserverd 系统层，支持 `-8f0` / `|8f0` lossy 预览与 BGRA 远程数据输出，视频帧原地写回原始相机缓冲区；微信/QQ/陌陌只注入音频输入钩子，不安装 App 侧视频帧/预览钩子。升级后请重启 SpringBoard，并彻底关闭再打开对应 App。
-- 聊天拍摄音频修复依赖 App 进程内的 AudioQueue/AudioUnit 录音接口；当前已实测微信，QQ/陌陌使用同一套钩子，但 0.7.48 在设备断电前未逐项实测。
-- 少数 App 若通过 `AVCaptureMovieFileOutput` 录制，会保底把完成后的文件替换为所选视频（含原声，时长会变成所选视频时长）；普通聊天拍摄不走这条路径。
+- 相机视频替换走 mediaserverd 系统层，支持 `-8f0` / `|8f0` lossy 预览与 BGRA 远程数据输出，视频帧原地写回原始相机缓冲区；不向任何 App 注入 dylib。升级后请重启 SpringBoard 并重启 mediaserverd。
+- 聊天拍摄音频现在依赖 mediaserverd 里 CoreAudio HAL 的麦克风输入 IOProc（`AudioDeviceCreateIOProcID` / `AudioDeviceCreateIOProcIDWithBlock`）；它只在相机采集活跃时替换麦克风，语音消息和纯语音通话保持真实麦克风。已在 iPhone X Rootless 的 QQ 聊天拍摄中验证 HAL 输入替换；微信在测试机未登录、陌陌未逐项复测。若某个 App 仍录到麦克风，请提供该次录制时的 `VirtualCameraManager` 日志。
 - 照片、Live Photo 和特殊相机模式仍可能不会被替换；当前也没有把预览里的缩放/旋转/镜像/屏幕染色和 9 宫格循环烧录进录像流。
 
 ## 请合法使用
