@@ -31,10 +31,10 @@ ul{padding-left:20px;color:#c3cee0;line-height:1.8;font-size:13px}
 <div class="card">
 <h2>当前包含</h2>
 <p class="muted">
-<strong>VirtualCamera (Rootless)</strong> 0.7.38 — Dopamine 无根环境<br>
-<strong>VirtualCamera (RootHide)</strong> 0.7.38 — RootHide 隐根环境<br>
+<strong>VirtualCamera (Rootless)</strong> 0.7.43 — Dopamine 无根环境<br>
+<strong>VirtualCamera (RootHide)</strong> 0.7.43 — RootHide 隐根环境<br>
 </p>
-<p class="muted">0.7.38 是系统服务层音视频替换 + App 预览层替换：SpringBoard 解码视频/音频并交给 mediaserverd 替换相机视频帧与麦克风音频；使用 UIKit 的 App 通过预览层/数据帧钩子同步同一全局所选视频；染色采样整块 LCD 的平均色。</p>
+<p class="muted">0.7.43 是系统服务层音视频替换：SpringBoard 解码视频/音频并交给 mediaserverd，在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含第三方 App 预览队列与 -8f0/|8f0 lossy 预览格式）与麦克风音频；染色采样整块 LCD 的平均色。</p>
 </div>
 <div class="card">
 <h2>使用方法</h2>
