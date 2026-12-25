@@ -4,8 +4,8 @@
 
 ## 下载
 
-- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.34_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.34_iphoneos-arm64_Rootless.deb)
-- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.34_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.34_iphoneos-arm64e_RootHide.deb)
+- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.38_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.38_iphoneos-arm64_Rootless.deb)
+- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.38_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.38_iphoneos-arm64e_RootHide.deb)
 
 ## 功能
 
@@ -47,9 +47,9 @@
 
 ## 限制
 
-- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide（0.7.34 悬浮窗拖动/锁屏隐藏）；以及 iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless。
-- 0.7.34 已知问题：切换 9 宫格后相机 App 偶尔直接退回桌面，等待抓取 Camera 崩溃报告后继续定位。
-- 相机替换注入所有使用 UIKit 的 App；悬浮窗由 SpringBoard 层常驻显示一份，桌面和所有 App 可见，不会重复出现两个。升级后请重启 SpringBoard，并彻底关闭再打开对应 App。
+- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide（0.7.38 悬浮窗拖动/锁屏隐藏/第三方 App 预览跟随）；以及 iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless。
+- 0.7.38 已知问题：切换 9 宫格后相机 App 偶尔直接退回桌面，等待抓取 Camera 崩溃报告后继续定位。
+- 相机替换注入所有使用 UIKit 的 App：系统 Camera App 跳过 App 侧钩子（由 mediaserverd 系统层替换），其他 App 通过预览层/AVCaptureVideoDataOutput 钩子同步同一全局所选视频，不提供每 App 独立选择；悬浮窗由 SpringBoard 层常驻显示一份，桌面和所有 App 可见，不会重复出现两个。升级后请重启 SpringBoard，并彻底关闭再打开对应 App。
 - 录像替换依赖 `AVCaptureMovieFileOutput` 录制代理；使用其他录制实现的 App 可能不会替换。
 - 预览替换依赖 `AVCaptureVideoPreviewLayer` + `AVCaptureVideoDataOutput`；照片、Live Photo 和特殊相机模式可能不会替换。
 - 当前没有把预览里的缩放/旋转/镜像/屏幕染色和 9 宫格循环烧录进录像文件；录像文件是所选视频原文件。
