@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.7.43
+Version: 0.7.44
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
 Installed-Size: 1140
-Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）并替换麦克风音频；不向 App 注入相机 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.43_iphoneos-arm64_Rootless.deb
-Size: 270984
-MD5sum: 8b53ed4b2d81a35e5d14739f00e4d447
-SHA1: 89617db7a5e1807e9c147d46603a3e299d6bb785
-SHA256: 65296fdbcc1dea50ea00b721bfb468535e40de0f96536c8d03191fe5b1093beb
-SHA512: d1a404197a7f194caf0e51b4b158d14a2f5f54441e44ad369554e21bf508641b8927c18de18b383d913f4926802c43e73abc162685c2348a8914ec52d4c8e453
+Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并替换麦克风音频；不向 App 注入相机 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.7.44_iphoneos-arm64_Rootless.deb
+Size: 272474
+MD5sum: ebd4a5a99a97b0026bbebf0984d8bbd0
+SHA1: 933284703643cc8a9d56ebddc676e509e0874254
+SHA256: 5b576ee81d31b14c6e5795668352394e0f20ff2276a3df4f53424e19385dad72
+SHA512: 796bc1739175e6d84af637d878a6f34fb70ffe1bbb6259217751f8c3829624352f7fecc07a0bd35c16bad5c5a7a7cf608ad7b5e3c4ede386d83dc0ceaed09c7d
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.7.43
+Version: 0.7.44
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
 Installed-Size: 1093
-Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）并替换麦克风音频；不向 App 注入相机 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.43_iphoneos-arm64e_RootHide.deb
-Size: 271674
-MD5sum: 703cc05c6935ee278d5a88418addd2b3
-SHA1: 157e2751d8eb063a7afc410b96696adfd42c601f
-SHA256: bb1927d850a31f960c75079ed618833965eb45a0c2c5e65dcb98003ed96881dd
-SHA512: e8b178345d62d98a37ca766e124d801168e807c115eb7f2bca5e12ed206b22b8f3a9bc32984272b09613a607c84bd69eb21a606393253c4ebef9d031636eaea8
+Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并替换麦克风音频；不向 App 注入相机 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.7.44_iphoneos-arm64e_RootHide.deb
+Size: 273202
+MD5sum: 89bbeda589598d023f56a8586a2bf0a3
+SHA1: e8a0cccda769936da08d4889dc68d179beac452d
+SHA256: b4f8bb88010478445f34562e58b5854bfca6feb3533ce608cdba0341b3c47b69
+SHA512: 5d2cb884e360d22ba5e250d6a7aed7dc39a7fb8e7300a1589e264aa5874ddf63c77380f98e25b2622d796d9dc89a885f372cd2b367af1a7325f0f05c1926e070
 Icon: icons/virtualcamera.png
