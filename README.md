@@ -4,8 +4,8 @@
 
 ## 下载
 
-- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.49_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.49_iphoneos-arm64_Rootless.deb)
-- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.49_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.49_iphoneos-arm64e_RootHide.deb)
+- Rootless（iphoneos-arm64）：[debs/VirtualCamera_0.7.56_iphoneos-arm64_Rootless.deb](debs/VirtualCamera_0.7.56_iphoneos-arm64_Rootless.deb)
+- RootHide（iphoneos-arm64e）：[debs/VirtualCamera_0.7.56_iphoneos-arm64e_RootHide.deb](debs/VirtualCamera_0.7.56_iphoneos-arm64e_RootHide.deb)
 
 ## 功能
 
@@ -47,7 +47,7 @@
 
 ## 限制
 
-- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide。0.7.48 曾用 App 内 AudioQueue 钩子验证微信文件传输助手聊天拍摄 8 秒录音替换且 App 未退出；0.7.44 微信聊天 60 秒录制通过。iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless：0.7.49 安装并测试 QQ 319046920 聊天拍摄，manager 日志确认 `audio HAL hooks installed: create=1 createBlock=1 getProperty=1`、`audio HAL input: dev=222 rate=48000 ch=1 bits=32 frames=1024`、`audio HAL input replaced`；全程无 App 注入，录制并发送成功。iPhone X 的微信在测试时为未登录状态，微信端到端未在该机复测。
+- 已测试：iPhone 13（iPhone14,5），iOS 16.3.1，RootHide。0.7.48 曾用 App 内 AudioQueue 钩子验证微信文件传输助手聊天拍摄 8 秒录音替换且 App 未退出；0.7.44 微信聊天 60 秒录制通过。iPhone X（iPhone10,3），iOS 16.7.16，Dopamine 3.0.13，Rootless：0.7.56 用合成测试视频（画面时间码 + 分频点音轨）在 QQ 319046920 聊天拍摄中验证，HAL 音频替换日志正常，音频连续无卡顿，录音内容与视频内容偏差约 35ms（音频略超前）；无 App 注入。0.7.49 也曾在 QQ 验证 HAL 输入替换。iPhone X 的微信在测试时为未登录状态，微信端到端未在该机复测。
 - 0.7.44 遗留问题：切换 9 宫格后相机 App 偶尔直接退回桌面，仍未单独重测。
 - 相机视频替换走 mediaserverd 系统层，支持 `-8f0` / `|8f0` lossy 预览与 BGRA 远程数据输出，视频帧原地写回原始相机缓冲区；不向任何 App 注入 dylib。升级后请重启 SpringBoard 并重启 mediaserverd。
 - 聊天拍摄音频现在依赖 mediaserverd 里 CoreAudio HAL 的麦克风输入 IOProc（`AudioDeviceCreateIOProcID` / `AudioDeviceCreateIOProcIDWithBlock`）；它只在相机采集活跃时替换麦克风，语音消息和纯语音通话保持真实麦克风。已在 iPhone X Rootless 的 QQ 聊天拍摄中验证 HAL 输入替换；微信在测试机未登录、陌陌未逐项复测。若某个 App 仍录到麦克风，请提供该次录制时的 `VirtualCameraManager` 日志。
