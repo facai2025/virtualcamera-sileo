@@ -1,35 +1,35 @@
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (Rootless)
-Version: 0.7.56
+Version: 0.8.0
 Architecture: iphoneos-arm64
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 1144
-Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并在系统相机音轨中替换麦克风音频；mediaserverd 另外在 CoreAudio HAL 输入 IOProc 层替换系统麦克风 PCM，覆盖微信/QQ/陌陌聊天拍摄的 AudioQueue 录音，不向任何 App 注入 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.56_iphoneos-arm64_Rootless.deb
-Size: 288614
-MD5sum: 78170872ae2e56817ea5737c33da01c6
-SHA1: 2b14341a8fac89b14ed4b931f235050b8d5224c1
-SHA256: b6d0abbbbc16e80b5a9cc8e71176b01d7b72a159f71650344164429f1fd59c2b
-SHA512: ac844da5a108bbe7d87fad4d5e1699a245f719f32907e13efc76c4bc05fb8dad24010a487e8827e595d01ab4672f801278b6d33fc94e16ac6f5d0139d8659cbe
+Installed-Size: 1463
+Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并在系统相机音轨中替换麦克风音频；mediaserverd 另外在 CoreAudio HAL 输入 IOProc 层替换系统麦克风 PCM，覆盖微信/QQ/陌陌聊天拍摄的 AudioQueue 录音，不向任何 App 注入 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标与「斑马字」文字视频图标（Safari 打开）、127.0.0.1:8092 控制面板与 /make 斑马字逐字视频生成器（生成后一键导入并启用虚拟摄像头）、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.8.0_iphoneos-arm64_Rootless.deb
+Size: 375358
+MD5sum: 7f878578f0d8cb668a86916214ff1e2e
+SHA1: eb2f312e590e27296339ca44f966fd73a26f11fe
+SHA256: 78a3d0b95c467745e8ccff09dbcc41d43d722e5b885a4813785bf094ef169919
+SHA512: 091e3f70395238eb0240a64983983895833e4134d5669a141f2f21b07fa7d8b13a6cc969ab2c2975fbeb9af34d7fd1732c7ef347888bf408d7b048927ee9a609
 Icon: icons/virtualcamera.png
 
 Package: com.virtualcamera.tweak
 Name: VirtualCamera (RootHide)
-Version: 0.7.56
+Version: 0.8.0
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit
 Maintainer: VirtualCamera
 Author: VirtualCamera
-Installed-Size: 1113
-Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并在系统相机音轨中替换麦克风音频；mediaserverd 另外在 CoreAudio HAL 输入 IOProc 层替换系统麦克风 PCM，覆盖微信/QQ/陌陌聊天拍摄的 AudioQueue 录音，不向任何 App 注入 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标（Safari 打开）、127.0.0.1:8092 控制面板、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
-Filename: debs/VirtualCamera_0.7.56_iphoneos-arm64e_RootHide.deb
-Size: 289480
-MD5sum: 096061afd4a8cb97456e8aa8e19a58e0
-SHA1: 94fd7eeb0a4a68e07715a9631208c7b6b98bb057
-SHA256: 7a297364dcc2c48a27f91aeb98569cf413c95afed60c5020db3e5f5e645f7f4f
-SHA512: f8d2f62e2e533e6abdf0d4c6e45b5e6052969cb5671984912f1bae968b4d66e6320d2c0a60db7c0ffeb94afcfe7093a915e937e93936acc5248966d89d37b90a
+Installed-Size: 1433
+Description: 系统服务层音视频替换：SpringBoard 解码所选视频并发布共享环，mediaserverd 在 BWNodeOutput、BWImageQueueSinkNode、BWRemoteQueueSinkNode 替换相机视频帧（含系统相机预览、第三方 App 远程预览队列及 -8f0/|8f0 lossy 预览与 BGRA 数据输出）视频帧原地写回原始相机缓冲区以避免长时间录制内存增长，并在系统相机音轨中替换麦克风音频；mediaserverd 另外在 CoreAudio HAL 输入 IOProc 层替换系统麦克风 PCM，覆盖微信/QQ/陌陌聊天拍摄的 AudioQueue 录音，不向任何 App 注入 dylib；9 宫格悬浮窗由 SpringBoard 层常驻显示一份；染色采样整块 LCD 的平均色。支持多视频库、主屏幕控制面板图标与「斑马字」文字视频图标（Safari 打开）、127.0.0.1:8092 控制面板与 /make 斑马字逐字视频生成器（生成后一键导入并启用虚拟摄像头）、旋转/镜像/帧率、0.5x–3.0x 视频缩放、声音开关。需要 iOS 15+，支持 Rootless 与 RootHide。
+Filename: debs/VirtualCamera_0.8.0_iphoneos-arm64e_RootHide.deb
+Size: 376212
+MD5sum: 934488f8c43f3388231f52836c01aac2
+SHA1: ba0c7f81c335ab0d40ff3ac5b053d29a722236fe
+SHA256: 529f0215d4c13505fabb4d2f468ce6c8ec2ea28fd644fbdaf8a9870cbc9e5ac9
+SHA512: f914668cbce2d5e2fc18bbdbead74a473575ce0ac89af3c8ff9f96fe73b22c1dbbc0281711e62c1a437d7c38056ecf1c53a4feb1934b9928ab98eba17f8cd639
 Icon: icons/virtualcamera.png
